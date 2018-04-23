@@ -1,4 +1,4 @@
-[[https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/images/cliEmailConfig.png]]
+[[https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/images/cliEmailConfig.png|100px]]
 The '''Email Configuration Tool''' ''(cliEmailConfig.exe)'' is the tool that assists in setting up email account information. It is one of the fundimental tools to help start up the sysetm in general, and is additionally required for [[Login#password-reset-tool|resetting passwords]].
 The usage is mostly done through a graphical user interface.
 

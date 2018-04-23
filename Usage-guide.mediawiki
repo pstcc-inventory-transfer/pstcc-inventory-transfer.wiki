@@ -5,15 +5,14 @@ This project has many pieces inside of it! Each part of this project was put tog
 This is the what your users (administrators too!) will be making the most out of. It is the main routine that's designed to get those transfers finished.
 
 *[[Login|The Login Screen:]] you can sign in here. If you forget the password for some reason, you can use...
-*[[Login#password-reset|The Password Reset tool]]
+*[[Login#password-reset-tool|The Password Reset tool]]
 *[[Inventory Transfer|The Inventory Transfer Tool:]]The main attraction! Move items around campus, and send a conformation email to the administrator telling what's new.
 *[[Inventory Scanner|The Inventory Scanner:]]Made Entirely by our friend [https://pstcc-inventory-transfer.github.io/#ben Ben Millsaps], this allows administrators to track changes in each room.
 
 ==Server features (back-end)==
 These are features that you can use if you have special access to the Windows server for the project:
 *[[Microsoft Access Database]]: from here, you can go to some forms that let you approve or deny any transfer requests done by employees.
-*[[cliEmailConfig|Email Client Configuration Tool:]]This is your key to the email system. Any recipients that get the emails from an inventory transfer (or password reset) can be modified with this tool.
-*[[cliEmail|Email Client:]]The email system! Configured with the tool above, it sends off letters to anyone who is in the contacts list, as well as any requested attachments.
+*[[Email|Email:]] The email system! it sends off letters to anyone who is in the contacts list, as well as any requested attachments.
 *[[scramblerVerify|Password Manager:]]This will help you in a pinch in case a new password isn't working, 
 
 =General Usage=

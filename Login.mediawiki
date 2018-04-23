@@ -1,12 +1,12 @@
 The login screen (index.php) is the source of all client side features. Two users can login: Technicians and Administrators; depending on who you login as, you will have access to a different page. If you forget your password, [[Login#password-reset-tool|You can request a new one.]]
 ==Introduction==
-[[https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/images/loginscreen.png|thumb|right|What you are greeted to when you launch the page.]]
+[[https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/images/loginscreen.png]]
 When launching the page, you are greeted with two user options: one for Technicians, and the other for Administrators. When Technicians log in, they get redirected to [[Inventory Transfer|The Inventory Transfer Tool]], where they can move items around on campus. 
 Administrators get redirected to [[Inventory Scanner|The Inventory Scanner Tool]], which allows them to see which items have been scanned so far in each room.
 
 Regardless of who users log in as, a password is required to access either page. Administrators cannot use the Inventory Scanner, and vice versa.
 ==Password Reset Tool==
-[[https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/images/loginscreen.png|thumb|left|The password Screen]]
+[[https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/images/preset.png]]
 If for some reason the user forgets the password, they can launch the '''Password Reset Tool'''. This sends a link to the administrator to reset the requested user's password
 This link goes to the same person (or people) who view transfer requests, and it expires after the day is over.
 

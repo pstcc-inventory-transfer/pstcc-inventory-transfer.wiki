@@ -1,3 +1,23 @@
+=Barcode Scanner=
+The barcode scanner works in 3 different ways on 3 different device types. The differences between these are explained below.
+==Android==
+All android devices are required to download the [[Barcode Scanner|https://play.google.com/store/apps/details?id=com.google.zxing.client.android&hl=en_US]] application by ZXing. Failure to do so will result in a non-functional barcode scanner.
+
+Once the application is installed, simply tap the barcode icon to the right of the ID textbox and scan your barcode. The web application will remove any spaces in the captured code and input it into the ID textbox.
+
+==iPhone & iOS==
+No additional setup is required for barcode scanning on iOS based devices. Simply tap the barcode icon to the right of the ID textbox and select "camera" when prompted. 
+
+Since a web-based solution has been implemented for iOS, the results may be somewhat less consistent. Below are some tips for getting the best results:
+#Be sure the camera has auto focused and that the image is clearly visible.
+#Avoid using flash unless necessary. (This tends to overexpose the image)
+#Remain still for a couple seconds after taking the image to minimize motion blur.
+
+==Desktop==
+There is no additional setup required to use a physical barcode on the desktop version of the application. Simply ensure that the ID textbox has focus, scan the barcode, and the application will do the rest.
+
+
+
 =Summary=
 This project has many pieces inside of it! Each part of this project was put together by one (or many) members at a time, with special care. Learn how to use each piece of our product below:
 

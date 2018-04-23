@@ -15,6 +15,9 @@ These are features that you can use if you have special access to the Windows se
 *[[cliEmailConfig|Email Client Configuration Tool:]]This is your key to the email system. Any recipients that get the emails from an inventory transfer (or password reset) can be modified with this tool.
 *[[cliEmail|Email Client:]]The email system! Configured with the tool above, it sends off letters to anyone who is in the contacts list, as well as any requested attachments.
 
+=Password Reset=
+Resetting your password is very simple. If either the administrator or technician passwords have been lost, simply click the "Forgot your password?" link near the bottom of the login page. From here, you'll be asked if you would like to reset the administrator or technician password. In either case, an email will be sent to the application admin designated in the email configuration file. This email will contain a generated link directing the administrator to enter a new password for the selected user. 
+
 =Barcode Scanner=
 The barcode scanner works in 3 different ways on 3 different device types. The differences between these are explained below.
 ==Android==

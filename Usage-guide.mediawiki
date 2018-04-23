@@ -1,3 +1,20 @@
+=Summary=
+This project has many pieces inside of it! Each part of this project was put together by one (or many) members at a time, with special care. Learn how to use each piece of our product below:
+
+==Main interface (front-end)==
+This is the what your users (administrators too!) will be making the most out of. It is the main routine that's designed to get those transfers finished.
+
+*[[Login|The Login Screen:]] you can sign in here. If you forget the password for some reason, you can use...
+*[[Password Reset|The Password Reset tool]]
+*[[Inventory Transfer|The Inventory Transfer Tool:]]The main attraction! Move items around campus, and send a conformation email to the administrator telling what's new.
+*[[Inventory Scanner|The Inventory Scanner:]]Made Entirely by our friend [https://pstcc-inventory-transfer.github.io/#ben Ben Millsaps], this allows administrators to track changes in each room.
+
+==Server features (back-end)==
+These are features that you can use if you have special access to the Windows server for the project:
+*[[Microsoft Access Database]]: from here, you can go to some forms that let you approve or deny any transfer requests done by employees.
+*[[cliEmailConfig|Email Client Configuration Tool:]]This is your key to the email system. Any recipients that get the emails from an inventory transfer (or password reset) can be modified with this tool.
+*[[cliEmail|Email Client:]]The email system! Configured with the tool above, it sends off letters to anyone who is in the contacts list, as well as any requested attachments.
+
 =Barcode Scanner=
 The barcode scanner works in 3 different ways on 3 different device types. The differences between these are explained below.
 ==Android==
@@ -15,22 +32,3 @@ Since a web-based solution has been implemented for iOS, the results may be some
 
 ==Desktop==
 There is no additional setup required to use a physical barcode on the desktop version of the application. Simply ensure that the ID textbox has focus, scan the barcode, and the application will do the rest.
-
-
-
-=Summary=
-This project has many pieces inside of it! Each part of this project was put together by one (or many) members at a time, with special care. Learn how to use each piece of our product below:
-
-==Main interface (front-end)==
-This is the what your users (administrators too!) will be making the most out of. It is the main routine that's designed to get those transfers finished.
-
-*[[Login|The Login Screen:]] you can sign in here. If you forget the password for some reason, you can use...
-*[[Password Reset|The Password Reset tool]]
-*[[Inventory Transfer|The Inventory Transfer Tool:]]The main attraction! Move items around campus, and send a conformation email to the administrator telling what's new.
-*[[Inventory Scanner|The Inventory Scanner:]]Made Entirely by our friend [https://pstcc-inventory-transfer.github.io/#ben Ben Millsaps], this allows administrators to track changes in each room.
-
-==Server features (back-end)==
-These are features that you can use if you have special access to the Windows server for the project:
-*[[Microsoft Access Database]]: from here, you can go to some forms that let you approve or deny any transfer requests done by employees.
-*[[cliEmailConfig|Email Client Configuration Tool:]]This is your key to the email system. Any recipients that get the emails from an inventory transfer (or password reset) can be modified with this tool.
-*[[cliEmail|Email Client:]]The email system! Configured with the tool above, it sends off letters to anyone who is in the contacts list, as well as any requested attachments.

@@ -35,3 +35,5 @@ Once all of the above are installed there is a fair amount of configuration that
         * ODBC
         * 
 ### 3. Setup ODBC connection in Microsoft Windows
+
+### 4. Create the users table in Access DB.

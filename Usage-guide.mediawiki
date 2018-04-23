@@ -15,6 +15,16 @@ These are features that you can use if you have special access to the Windows se
 *[[cliEmailConfig|Email Client Configuration Tool:]]This is your key to the email system. Any recipients that get the emails from an inventory transfer (or password reset) can be modified with this tool.
 *[[cliEmail|Email Client:]]The email system! Configured with the tool above, it sends off letters to anyone who is in the contacts list, as well as any requested attachments.
 
+=General Usage=
+The web application operates via 2 different views: one for administrators and one for technicians. The differences in usage are shown below:
+==Administrator==
+Upon logging in with administrator credentials, you are immediately greeted by a separate web application called an "Inventory Scanner". This application allows an administrator to select a room number, view all items in that room, and actively "check off" each item in the room as they scan them. 
+
+This is designed for state-mandated inventory audits when administrators must ensure that only the items needed in a room actually reside there.
+
+==Technician==
+Upon logging in with technician credentials, you are greeted by the main web application. From this application you can select one or multiple items to transfer, and submit those transfers for review by the designated administrator. 
+
 =Password Reset=
 Resetting your password is very simple. If either the administrator or technician passwords have been lost, simply click the "Forgot your password?" link near the bottom of the login page. From here, you'll be asked if you would like to reset the administrator or technician password. In either case, an email will be sent to the application admin designated in the email configuration file. This email will contain a generated link directing the administrator to enter a new password for the selected user. 
 

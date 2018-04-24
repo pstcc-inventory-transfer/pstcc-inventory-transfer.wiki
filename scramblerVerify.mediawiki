@@ -1,6 +1,6 @@
 The '''Password Manager''' (scramblerVerify.exe) is the core program that deals with user passwords. It is a hybrid between a command line program, and a graphical user interface.
 
-The program has the ability to export hashes or an ''essense'' of a keyword entered by the user, and either print it or export it to a text file. It doesn't store passwords, but if the user can check if the password has been registered in the system by either comparing it to an external file,a set of hashes, or both.
+The program has the ability to export hashes or an ''essense'' of a keyword entered by the user, and either print it or export it to a text file. It doesn't store passwords, but the user can check if the password has been registered in the system by either comparing it to an external file,a set of hashes, or both.
 
 This wiki page walks the user through the usage of the grapical user interface, however the command line interface is primarily used to compare values from the Database in this project's code. To learn more about the command line usage, see: [https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/blob/master/verification/README.MD the github README file.]
 
@@ -9,7 +9,7 @@ This wiki page walks the user through the usage of the grapical user interface, 
 When launching the program, you will be greeted with two available options: '''Encrypt, and Compare'''. In order to unlock the other options, you either need to open an existing file, or create a new one. These modes, and how they function are described below.
 
 ==Encrypting/adding passwords==
-As stated in the introduction, passwords are never stored. If you want to use that password without storing it, you need something called a ''hash''. This doesn't have the password, but you can tell somebody succesfully logged in if what they used could be turned into another has just like the one you are storing.
+As stated in the introduction, passwords are never stored. If you want to use that password without storing it, you need something called a ''hash''. This doesn't have the password, but you can tell somebody succesfully logged in if what they used could be turned into another hash just like the one you are storing.
 
 As a result, when encrypting values, you are given the following output when you are finished typing in new "passwords":
 [[https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/images/scramblerNoFile.PNG]]

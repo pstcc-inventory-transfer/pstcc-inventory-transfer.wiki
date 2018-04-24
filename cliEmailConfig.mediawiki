@@ -3,14 +3,15 @@
 The '''Email Configuration Tool''' ''(cliEmailConfig.exe)'' is the tool that assists in setting up email account information. It is one of the fundimental tools to help start up the sysetm in general, and is additionally required for [[Login#password-reset-tool|resetting passwords]].
 The usage is mostly done through a graphical user interface.
 
-The program in it's core is designed to manipulate ''.econf'' files for use in the actual [https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/blob/master/verification/README.MD email client]. The file itself contains personal information for sender email and password, as well as other items. Because of this, this information is encrypted, and can only be read by this program.
+The program in it's core is designed to manipulate ''.econf'' files for use in the actual [https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/blob/master/emailClient/README.MD#cliemailexe email client]. The file itself contains personal information for sender email and password, as well as other items. Because of this, this information is encrypted, and can only be read by this program.
 
-If you wish to keep this feature restricted, it can be moved out of the directory, as it's not needed for the site itself to function, but it is needed for any configuration for emails, therefore it is adviseable to keep this in a location that one can remember.
+If you wish to keep this feature restricted, it can be moved out of the directory, as it's not needed for the site itself to function, but it is needed for any configuration for emails, therefore it is advisable to keep this in a location that one can remember.
 
 ==Usage==
 When starting this program, you are greeted with a restricted screen. In order to get started, you can choose to either create a new econf, or open an existing one. You can do this by clicking '''File'''.
 
 Each Configuration file needs a password in order to access it's contents. Once the user has successfully unlocked the file,they are greeted with new/existing parameters that can be created, changed or deleted.
+
 [[https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/images/cliEmailConfigInterface.PNG]]
 
 Below is a desription of each of the fields that the user can enter:
@@ -19,17 +20,17 @@ Below is a desription of each of the fields that the user can enter:
 *'''Server Email:''' This address goes to your email account. It can be different from above, as long as it's tied to the same account. This email is not shown in the "From" section of the email, so you can keep this hidden.
 *'''Password:''' The password that logs into the remote email server. The program itself is not a mail server, so you need this, and the information described below:
 *'''SMTP server:''' This is the address for the email server you wish to communicate with. A list of common servers are shown below.
-*'''Port:''' The port number is for the server addressed already specified.
+*'''Port:''' The port number is for the server address specified in the box above it These ports are unique, so they have to match the address for the desired server.
 
 ===List of common addresses and ports===
 #'''Google:''' Smtp.google.com:465
-#'''Micorosoft outlook:''' Smtp.live.com:587 (microsoft)
-#'''Microsoft office 365:''' Smtp.office365.com:587 (office)
+#'''Micorosoft outlook:''' Smtp.live.com:587
+#'''Microsoft office 365:''' Smtp.office365.com:587
 
-'''NOTE:''' some campuses block certain addresses from being used to send emails on local machines, in Pellissippi's case, it blocks google's smpt client from being used. Therefore, success with this program ultimately depends on what addresses are allowed on campus. This shouldn't be an issue if one intends to use a microsoft email address.
+'''NOTE:''' some campuses block certain addresses from being used to send emails on local machines, in Pellissippi's case, it blocks google's smpt client from being used on certain internet connections. Therefore, success with this program ultimately depends on what addresses are allowed on said connection. This shouldn't be an issue if one intends to use a microsoft email address on site.
 
 ==Email recipients==
 Email recipients can be found on the right hand corner. You can add, edit, and remove people with the buttons below the list. Each recipient needs a name, though, it will only be shown if the recipient's client doesn't have him/her on the the list.
 
 ==Saving==
-When the user is finished with configuration, they can save it by clicking ''File -> Save''; for the current steup of the system, the program calls ''./emailClient/default.econf'' when searching for the person to send to. As such, the program automatically provides the name "default.econf" when saving it for the first time. Saving with a differnet name and/or location will not allow the current email setup to work. However, this can easily be changed in any future development.
+When the user is finished with configuration, they can save it by clicking ''File -> Save''; for the current steup of the system, the emailClient calls ''./emailClient/default.econf'' when searching for the person to send to. As such, this program automatically provides the name "default.econf" when saving it for the first time. Saving with a differnet name and/or location will not allow the current email setup to work. However, this can easily be changed in any future development.

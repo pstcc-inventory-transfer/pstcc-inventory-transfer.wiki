@@ -1,8 +1,9 @@
-[[https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/images/cliEmailConfig.png|100px]]
+[[https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/images/cliEmailConfig.png]]
+
 The '''Email Configuration Tool''' ''(cliEmailConfig.exe)'' is the tool that assists in setting up email account information. It is one of the fundimental tools to help start up the sysetm in general, and is additionally required for [[Login#password-reset-tool|resetting passwords]].
 The usage is mostly done through a graphical user interface.
 
-The program in it's core is designed to manipulate ''.econf'' files for use in the actual [[cliEmail|email client]]. The file itself contains personal information for sender email and password, as well as other items. Because of this, this information is encrypted, and can only be read by this program.
+The program in it's core is designed to manipulate ''.econf'' files for use in the actual [https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/blob/master/verification/README.MD email client]. The file itself contains personal information for sender email and password, as well as other items. Because of this, this information is encrypted, and can only be read by this program.
 
 If you wish to keep this feature restricted, it can be moved out of the directory, as it's not needed for the site itself to function, but it is needed for any configuration for emails, therefore it is adviseable to keep this in a location that one can remember.
 
@@ -11,6 +12,7 @@ When starting this program, you are greeted with a restricted screen. In order t
 
 Each Configuration file needs a password in order to access it's contents. Once the user has successfully unlocked the file,they are greeted with new/existing parameters that can be created, changed or deleted.
 [[https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/images/cliEmailConfigInterface.PNG]]
+
 Below is a desription of each of the fields that the user can enter:
 *'''Name:''' This states who the email is coming from. This field will not be shown to the receiver if they already have this email in the contacts list of the program they are using.
 *'''Sending Email:''' This is the email that the recipient will see when they want to know who sent the email. the only emails you can use are the aliases of your email account, they cannot be random, however it can be the same as the email described below.
@@ -23,6 +25,8 @@ Below is a desription of each of the fields that the user can enter:
 #'''Google:''' Smtp.google.com:465
 #'''Micorosoft outlook:''' Smtp.live.com:587 (microsoft)
 #'''Microsoft office 365:''' Smtp.office365.com:587 (office)
+
+'''NOTE:''' some campuses block certain addresses from being used to send emails on local machines, in Pellissippi's case, it blocks google's smpt client from being used. Therefore, success with this program ultimately depends on what addresses are allowed on campus. This shouldn't be an issue if one intends to use a microsoft email address.
 
 ==Email recipients==
 Email recipients can be found on the right hand corner. You can add, edit, and remove people with the buttons below the list. Each recipient needs a name, though, it will only be shown if the recipient's client doesn't have him/her on the the list.

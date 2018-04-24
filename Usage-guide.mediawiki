@@ -12,7 +12,7 @@ This is the what your users (administrators too!) will be making the most out of
 ==Server features (back-end)==
 These are features that you can use if you have special access to the Windows server for the project:
 *[[Microsoft Access Database]]: from here, you can go to some forms that let you approve or deny any transfer requests done by employees.
-*[[Email|Email:]] The email system! it sends off letters to anyone who is in the contacts list, as well as any requested attachments.
+*Email: The email system! it sends off letters to anyone who is in the contacts list, as well as any requested attachments. The process is separated into two parts: [[cliEmailConfig|the configuration tool]], and [https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/blob/master/emailClient/README.MD#cliemailconfigexe the client itself].
 *[[scramblerVerify|Password Manager:]]This will help you in a pinch in case a new password isn't working, 
 
 =General Usage=

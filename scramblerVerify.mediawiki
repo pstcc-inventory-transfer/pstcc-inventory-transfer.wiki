@@ -1,0 +1,43 @@
+The '''Password Manager''' (scramblerVerify.exe) is the core program that deals with user passwords. It is a hybrid between a command line program, and a graphical user interface.
+
+The program has the ability to export hashes or an ''essense'' of a keyword entered by the user, and either print it or export it to a text file. It doesn't store passwords, but if the user can check if the password has been registered in the system by either comparing it to an external file,a set of hashes, or both.
+
+This wiki page walks the user through the usage of the grapical user interface, however the command line interface is primarily used to compare values from the Database in this project's code. To learn more about the command line usage, see: [https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/blob/master/verification/README.MD the github README file.]
+
+=Usage=
+===Starting the program===
+When launching the program, you will be greeted with two available options: '''Encrypt, and Compare'''. In order to unlock the other options, you either need to open an existing file, or create a new one. These modes, and how they function are described below.
+
+==Encrypting/adding passwords==
+As stated in the introduction, passwords are never stored. If you want to use that password without storing it, you need something called a ''hash''. This doesn't have the password, but you can tell somebody succesfully logged in if what they used could be turned into another has just like the one you are storing.
+
+As a result, when encrypting values, you are given the following output when you are finished typing in new "passwords":
+[[https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/images/scramblerNoFile.PNG]]
+
+If the user doesn't have a file being used, the hashes will output into the box at the bottom of the program. You can use these to manually reset a password in the [[Microsoft Access Database]] instead of using the password reset tool.
+
+On the contrary, if it is desired to keep these hashes in an external file, there's an option for that too; in fact, if you specify a file that you want to use there are additional features that unlock:
+[[https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/images/scramblerAdd.PNG]]
+
+When the user hits "Go", instead of revealing the scrambled values, the program is aware a file is being used, so it makes it easier to remember any passwords you may have entered, by adding them to a convenient "Known Passwords" list. With this, you can double click in any mode to place this password in the box so you don't have to type it in again!
+
+==Checking if passwords exists==
+[[https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/images/scramblerAdd.PNG]]
+
+In this mode, you can check to see if a password exists by checking a file, or hashes gathered from the above example. The top box let's the user enter a password to check for, while the bottom box is for hashes that may or may not contain the passcode. If there is a password that was confirmed to exist, anything from the known phrases list can be double-clicked into the first box.
+
+If a new password is found that isn't in the list, it will be added.
+
+==Removing passwords==
+[[https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/images/scramblerRemove.PNG]]
+
+This feature is exclusive to external files. When a password is removed, associated items on the known phrases list will also be removed. Regardless if the password exists in the text file, the process will always succeed. It is advised to be aware of what you are deleting and vice versa.
+
+To erase an entire file and start over, navigate to ''File -> Clear''.
+
+==Replacing a password==
+[[https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/images/scramblerReplace.PNG]]
+
+This feature is exclusive to external files, and combines removing and adding a password into one convienent step. Using this mode reduces the amount of time it takes to write the file in half.
+
+Passwords repalced will also be replaced in the known phrases as well.

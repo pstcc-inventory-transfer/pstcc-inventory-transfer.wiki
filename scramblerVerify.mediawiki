@@ -22,7 +22,7 @@ On the contrary, if it is desired to keep these hashes in an external file, ther
 When the user hits "Go", instead of revealing the scrambled values, the program is aware a file is being used, so it makes it easier to remember any passwords you may have entered, by adding them to a convenient "Known Passwords" list. With this, you can double click in any mode to place this password in the box so you don't have to type it in again!
 
 ==Checking if passwords exists==
-[[https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/images/scramblerAdd.PNG]]
+[[https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/images/scramblerCompare.PNG]]
 
 In this mode, you can check to see if a password exists by checking a file, or hashes gathered from the above example. The top box let's the user enter a password to check for, while the bottom box is for hashes that may or may not contain the passcode. If there is a password that was confirmed to exist, anything from the known phrases list can be double-clicked into the first box.
 

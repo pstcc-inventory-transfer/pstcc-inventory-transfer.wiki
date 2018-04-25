@@ -1,6 +1,6 @@
 * [Home](https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki)
 * [Setup](https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/Setup)
-   - [Encription](https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/scramblerVerify)
+   - [Encryption](https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/scramblerVerify)
    - [Email Config](https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/cliEmailConfig)
    - [Database tables](https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/Database-Table-Info)
 * [Login Page](https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/Login)

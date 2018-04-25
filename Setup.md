@@ -2,7 +2,7 @@
 As stated in the project summary, Pellissippi State had an existing Microsoft Access database and wanted to keep it. Because of this we built our solution on the Microsoft Windows operating system and its Internet Information Services (IIS) to host our website. We then installed PHP 7.2.4 as our scripting language of choice.
 
 ## Installation
-The versions listed below have been tested and verified. If you're using anything other than is listed the results cannot be guaranteed. 
+The versions listed below have been tested and verified. If you're using anything other than is listed the results cannot be guaranteed. At you point you get stuck you can find step-by-step instruction on Microsoft's website at the following address: [IIS & PHP Installation Instructions](https://docs.microsoft.com/en-us/iis/application-frameworks/scenario-build-a-php-website-on-iis/configuring-step-1-install-iis-and-php)
 
 ### 1. Operating system
     * Microsoft Windows Server 2012
@@ -15,13 +15,12 @@ The versions listed below have been tested and verified. If you're using anythin
         - IIS Management Console
         - CGI**
         - ODBC Logging
-
-*Add any additional roles you see fit. If you're building an SSL site you may want to add those feature as well.
-**Required for a PHP installation.
-
 - Features:
     - .NET Framework 3.5 (includes 2.0 & 3.0)
     - .NET Framework 4.6
+
+*Add any additional roles you see fit. If you're building an SSL site you may want to add those feature as well.
+**Required for a PHP installation.
 
 ### 2. Scripting Language
     
@@ -52,16 +51,17 @@ Once all of the above are installed there is a fair amount of configuration that
         * extension=php_odbc.dll
         * date.timezone = America/Eastern
         * odbc.allow_persistent = On
-        * 
-        * 
-        * 
-        * 
-        * 
+        * odbc.check_persistent = On
+        * odbc.max_persistent = -1
+        * odbc.max_links = -1
+        * odbc.defaultlrl = 4096
+        * odbc.defaultbinmode = 1
     **Turn OFF (;)**
         * cgi.force_redirect = 0
         * fastcgi.logging = 0
         
 ### 3. Setup ODBC connection in Microsoft Windows
+ 
 
 ### 4. Create the users table in Access DB.
 

@@ -12,27 +12,30 @@ The versions listed below have been tested and verified. If you're using anythin
 *We built our dev platform on Server 2012 R2 but the PSCC server was built on Server 2016 and we've made it work on both.
 
 ### 1.a Microsoft Windows Roles and Features 
-This section applies to [Configuring Step 1: Install IIS and PHP](https://docs.microsoft.com/en-us/iis/application-frameworks/scenario-build-a-php-website-on-iis/configuring-step-1-install-iis-and-php) in the Microsoft document. At this point it will tell you to try and use the Web PI. You'll want to ignore this part because if you do, you'll quickly discover that it doesn't work. You'll have to use the manual steps but don't worry, they aren't bad at all.
+This section applies to [Configuring Step 1: Install IIS and PHP 1.1](https://docs.microsoft.com/en-us/iis/application-frameworks/scenario-build-a-php-website-on-iis/configuring-step-1-install-iis-and-php) in the Microsoft document. At this point it will tell you to try and use the Web PI. You'll want to ignore this part because if you do, you'll quickly discover that it doesn't work. You'll have to use the manual steps but don't worry, they aren't bad at all.
+
+As stated in the document, CGI is the only required role to be installed with PHP. I've included a couple other roles and features to install along with the 
 
 - Roles:
-    - Web Server IIS*
+    - Web Server IIS
         - IIS Management Console
-        - CGI**
+        - CGI*
         - ODBC Logging
 - Features:
     - .NET Framework 3.5 (includes 2.0 & 3.0)
     - .NET Framework 4.6
 
-*Add any additional roles you see fit. If you're building an SSL site you may want to add those feature as well.
-**Required for a PHP installation.
+*Required.
 
-### 2. Install PHP
+### 2. Install PHP [Configuring Step 1: Install IIS and PHP 1.1](https://docs.microsoft.com/en-us/iis/application-frameworks/scenario-build-a-php-website-on-iis/configuring-step-1-install-iis-and-php)
     
 * PHP 7.1 - VC14 x64 Non Thread Safe version [Download 7.1 here](https://windows.php.net/downloads/releases/php-7.1.16-nts-Win32-VC14-x64.zip)
     
 * PHP 7.2 - VC15 x64 Non Thread Safe version [Download 7.2 here](https://windows.php.net/downloads/releases/php-7.2.4-nts-Win32-VC15-x64.zip)
 
     *For the 32bit (x86) version please visit the site at https://windows.php.net/download
+
+
 
 ### 3. Database
     * Microsoft Access 2013(x64)

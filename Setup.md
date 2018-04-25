@@ -43,6 +43,21 @@ It should be noted that we did not install or use WinCache. Use it at your own r
 4. In the System Properties window, select the Advanced tab, and then click Environment Variables.
 5. Under System variables, select Path, and then click Edit.
 6. Add the path to your PHP installation folder to the end of the Variable value, for example `;C:\PHP`. Click OK.
+
+### 3. Database
+At this point you'll need to run the Microsoft Access installer for your respective Access version. Office 365 often comes with a version of Microsoft Access. Below are the version we've tested and were able to make work.
+
+- Microsoft Access 2013(x64)
+
+- Microsoft Access 2016(x64)
+   - AccessDatabaseEngine_X64.exe - must be installed if installing version 2016
+          [ADE_x64 Download](https://www.microsoft.com/en-us/download/details.aspx?id=54920)
+
+## Configuration
+Once all of the above are installed there is a fair amount of configuration that will need to be done with each component.
+
+### 1. Configure IIS [1.3. Download and Install PHP Manually](https://docs.microsoft.com/en-us/iis/application-frameworks/scenario-build-a-php-website-on-iis/configuring-step-1-install-iis-and-php#13-download-and-install-php-manually)
+
 7. Open IIS Manager, select the hostname of your computer in the Connections panel, and then double-click Handler Mappings. ![Handler Mappings Icon](https://www.webdavsystem.com/media/1184/webservertroothandlermappings.png)
 8. In the Action panel, click Add Module Mapping.
 9. In Request path, type *.php.
@@ -53,20 +68,6 @@ It should be noted that we did not install or use WinCache. Use it at your own r
 14. Select the hostname of your computer in the Connections panel, and double-click Default Document.
 15. In the Action panel, click Add. Type Index.php in the Name box, and then click OK.
 16. Click Add again. Type Default.php in the Name box, and then click OK.
-
-### 3. Database
-- Microsoft Access 2013(x64)
-
-- Microsoft Access 2016(x64)
-   - AccessDatabaseEngine_X64.exe - must be installed if installing version 2016
-          [ADE_x64 Download](https://www.microsoft.com/en-us/download/details.aspx?id=54920)
-
-## Configuration
-Once all of the above are installed there is a fair amount of configuration that will need to be done with each component.
-
-### 1. Configure IIS
-        * PHP configuration
-        * HTTPS configuration - with certificate
 
 ### 2. Configure PHP.ini file
 

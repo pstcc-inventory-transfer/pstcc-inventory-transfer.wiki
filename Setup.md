@@ -38,11 +38,10 @@ As stated in the document, CGI is the only required role to be installed with PH
 
 
 ### 3. Database
-* Microsoft Access 2013(x64)
+- Microsoft Access 2013(x64)
 
-* Microsoft Access 2016(x64)
-
-    *AccessDatabaseEngine_X64.exe - must be installed if installing version 2016
+- Microsoft Access 2016(x64)
+   - AccessDatabaseEngine_X64.exe - must be installed if installing version 2016
           [ADE_x64 Download](https://www.microsoft.com/en-us/download/details.aspx?id=54920)
 
 ## Configuration
@@ -52,23 +51,23 @@ Once all of the above are installed there is a fair amount of configuration that
         * PHP configuration
         * HTTPS configuration - with certificate
 ### 2. Configure PHP.ini file
-    **Turn ON (set)**
-        * extension_dir = "C:\PHP\x64\ext"
-        * fastcgi.impersonate = 1
-        * upload_tmp_dir = C:\inetpub\logs\
-        * extension=pdo_odbc
-        * extension=php_odbc.dll
-        * date.timezone = America/Eastern
-        * odbc.allow_persistent = On
-        * odbc.check_persistent = On
-        * odbc.max_persistent = -1
-        * odbc.max_links = -1
-        * odbc.defaultlrl = 4096
-        * odbc.defaultbinmode = 1
-    **Turn OFF (;)**
-        * cgi.force_redirect = 0
-        * fastcgi.logging = 0
-        
+**Turn ON (set)**
+    * extension_dir = "C:\PHP\x64\ext"
+    * fastcgi.impersonate = 1
+    * upload_tmp_dir = C:\inetpub\logs\
+    * extension=pdo_odbc
+    * extension=php_odbc.dll
+    * date.timezone = America/Eastern
+    * odbc.allow_persistent = On
+    * odbc.check_persistent = On
+    * odbc.max_persistent = -1
+    * odbc.max_links = -1
+    * odbc.defaultlrl = 4096
+    * odbc.defaultbinmode = 1
+**Turn OFF (;)**
+    * cgi.force_redirect = 0
+    * fastcgi.logging = 0
+ 
 ### 3. Setup ODBC connection in Microsoft Windows
  
 

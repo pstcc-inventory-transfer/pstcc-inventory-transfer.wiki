@@ -150,3 +150,4 @@ _Before proceeding_, obtain and install the appropriate ODBC driver for the data
 
 You're Done!
 
+## Create new User tables in Access DB [Database page](https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/Database-Table-Info#create-the-new-tblusers-table)

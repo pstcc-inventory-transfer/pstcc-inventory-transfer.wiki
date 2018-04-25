@@ -27,7 +27,7 @@ As stated in the document, CGI is the only required role to be installed with PH
 
 *Required.
 
-### 2. Install PHP [Configuring Step 1: Install IIS and PHP 1.1](https://docs.microsoft.com/en-us/iis/application-frameworks/scenario-build-a-php-website-on-iis/configuring-step-1-install-iis-and-php)
+### 2. Install PHP [Configuring Step 1: Install IIS and PHP 1.3](https://docs.microsoft.com/en-us/iis/application-frameworks/scenario-build-a-php-website-on-iis/configuring-step-1-install-iis-and-php#13-download-and-install-php-manually)
     
 * PHP 7.1 - VC14 x64 Non Thread Safe version [Download 7.1 here](https://windows.php.net/downloads/releases/php-7.1.16-nts-Win32-VC14-x64.zip)
     
@@ -35,7 +35,7 @@ As stated in the document, CGI is the only required role to be installed with PH
 
     *For the 32bit (x86) version please visit the site at https://windows.php.net/download
 
-
+It should be noted that we did not install or use WinCache. Use it at your own risk.
 
 ### 3. Database
 - Microsoft Access 2013(x64)
@@ -50,23 +50,15 @@ Once all of the above are installed there is a fair amount of configuration that
 ### 1. Configure IIS
         * PHP configuration
         * HTTPS configuration - with certificate
+
 ### 2. Configure PHP.ini file
-**Turn ON (set)**
-    * extension_dir = "C:\PHP\x64\ext"
-    * fastcgi.impersonate = 1
-    * upload_tmp_dir = C:\inetpub\logs\
-    * extension=pdo_odbc
-    * extension=php_odbc.dll
-    * date.timezone = America/Eastern
-    * odbc.allow_persistent = On
-    * odbc.check_persistent = On
-    * odbc.max_persistent = -1
-    * odbc.max_links = -1
-    * odbc.defaultlrl = 4096
-    * odbc.defaultbinmode = 1
-**Turn OFF (;)**
-    * cgi.force_redirect = 0
-    * fastcgi.logging = 0
+
+- odbc.allow_persistent = On
+- odbc.check_persistent = On
+- odbc.max_persistent = -1
+- odbc.max_links = -1
+- odbc.defaultlrl = 4096
+- odbc.defaultbinmode = 1
  
 ### 3. Setup ODBC connection in Microsoft Windows
  

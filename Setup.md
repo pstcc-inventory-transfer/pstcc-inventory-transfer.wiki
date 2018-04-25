@@ -5,9 +5,9 @@ As stated in the project summary, Pellissippi State had an existing Microsoft Ac
 The versions listed below have been tested and verified. If you're using anything other than what is listed the results cannot be guaranteed. At any point you get stuck you can find step-by-step instructions on Microsoft's website at the following address: [Overview: Build a PHP Website on IIS](https://docs.microsoft.com/en-us/iis/application-frameworks/scenario-build-a-php-website-on-iis/overview-build-a-php-website-on-iis) where they will walk you through everything from planning to installation and configuration. I'll try and link each section to the correct page within this document.
 
 ### 1. Operating system
-    - Microsoft Windows Server 2012
-    - Microsoft Windows Server 2012 R2
-    - Microsoft Windows Server 2016 (Recommended)
+- Microsoft Windows Server 2012
+- Microsoft Windows Server 2012 R2
+- Microsoft Windows Server 2016 (Recommended)
 
 *We built our dev platform on Server 2012 R2 but the PSCC server was built on Server 2016 and we've made it work on both.
 
@@ -38,11 +38,11 @@ As stated in the document, CGI is the only required role to be installed with PH
 
 
 ### 3. Database
-    * Microsoft Access 2013(x64)
+* Microsoft Access 2013(x64)
 
-    * Microsoft Access 2016(x64)
+* Microsoft Access 2016(x64)
 
-        *AccessDatabaseEngine_X64.exe - must be installed if installing version 2016
+    *AccessDatabaseEngine_X64.exe - must be installed if installing version 2016
           [ADE_x64 Download](https://www.microsoft.com/en-us/download/details.aspx?id=54920)
 
 ## Configuration

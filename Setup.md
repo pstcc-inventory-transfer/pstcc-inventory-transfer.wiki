@@ -37,17 +37,17 @@ As stated in the document, CGI is the only required role to be installed with PH
 
 It should be noted that we did not install or use WinCache. Use it at your own risk.
 
-1. Extract all files in the PHP .zip package to a folder of your choice, for example C:\PHP\.
-2. Extract the WinCache .zip package to the PHP extensions folder (\ext), for example C:\PHP\ext. The WinCache .zip package contains one file (Php_wincache.dll).
+1. Extract all files in the PHP .zip package to a folder of your choice, for example `C:\PHP\`.
+2. Extract the WinCache .zip package to the PHP extensions folder (\ext), for example `C:\PHP\ext`. The WinCache .zip package contains one file (Php_wincache.dll).
 3. Open Control Panel, click System and Security, click System, and then click Advanced system settings.
 4. In the System Properties window, select the Advanced tab, and then click Environment Variables.
 5. Under System variables, select Path, and then click Edit.
-6. Add the path to your PHP installation folder to the end of the Variable value, for example ;C:\PHP. Click OK.
-7. Open IIS Manager, select the hostname of your computer in the Connections panel, and then double-click Handler Mappings.
+6. Add the path to your PHP installation folder to the end of the Variable value, for example `;C:\PHP`. Click OK.
+7. Open IIS Manager, select the hostname of your computer in the Connections panel, and then double-click Handler Mappings. ![Handler Mappings Icon](https://www.webdavsystem.com/media/1184/webservertroothandlermappings.png)
 8. In the Action panel, click Add Module Mapping.
 9. In Request path, type *.php.
-10. From the Module menu, select FastCgiModule.
-11. In the Executable box, type the full path to Php-cgi.exe, for example C:\PHP\Php-cgi.exe.
+10. From the Module menu, select FastCgiModule. ![FastCgiModule](https://support.plesk.com/hc/article_attachments/360002967033/mceclip1.png)
+11. In the Executable box, type the full path to Php-cgi.exe, for example `C:\PHP\Php-cgi.exe`.
 12. In Name, type a name for the module mapping, for example FastCGI.
 13. Click OK.
 14. Select the hostname of your computer in the Connections panel, and double-click Default Document.

@@ -58,14 +58,14 @@ At this point all the applications you will need should be installed. However, t
 
 ## 1. Configure IIS - [1.3. Download and Install PHP Manually](https://docs.microsoft.com/en-us/iis/application-frameworks/scenario-build-a-php-website-on-iis/configuring-step-1-install-iis-and-php#13-download-and-install-php-manually)
 
-7. Open IIS Manager, select the hostname of your computer in the Connections panel, and then double-click Handler Mappings. ![Handler Mappings Icon](https://www.webdavsystem.com/media/1184/webservertroothandlermappings.png)
-8. In the Action panel, click Add Module Mapping.
+7. Open IIS Manager, select the hostname of your computer in the Connections panel, and then double-click **`Handler Mappings`**. ![Handler Mappings Icon](https://www.webdavsystem.com/media/1184/webservertroothandlermappings.png)
+8. In the Action panel, click **`Add Module Mapping`**.
 9. In Request path, type **`*.php`**.
 10. From the Module menu, select FastCgiModule. ![FastCgiModule](https://support.plesk.com/hc/article_attachments/360002967033/mceclip1.png)
-11. In the Executable box, type the full path to Php-cgi.exe, for example **`C:\PHP\Php-cgi.exe`**.
+11. In the Executable box, type _the full path to **Php-cgi.exe**_, for example **`C:\PHP\Php-cgi.exe`**.
 12. In Name, type a name for the module mapping, for example FastCGI.
 13. Click OK.
-14. Select the hostname of your computer in the Connections panel, and double-click `Default Document`.
+14. Select the hostname of your computer in the Connections panel, and double-click **`Default Document`**.
 15. In the Action panel, click Add. Type **Index.php** in the Name box, and then click OK.
 16. Click Add again. Type **Default.php** in the Name box, and then click OK.
 

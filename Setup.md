@@ -6,9 +6,7 @@ The versions listed below have been tested and verified. If you're using anythin
 
 ### 1. Operating system
     * Microsoft Windows Server 2012
-    or
     * Microsoft Windows Server 2012 R2
-    or
     * Microsoft Windows Server 2016 (Recommended)
 
 ### 1.a Microsoft Windows Roles and Features
@@ -31,13 +29,12 @@ The versions listed below have been tested and verified. If you're using anythin
     
 * PHP 7.2 - VC15 x64 Non Thread Safe version [Download 7.2 here](https://windows.php.net/downloads/releases/php-7.2.4-nts-Win32-VC15-x64.zip)
 
-For the 32bit (x86) version please visit the site at https://windows.php.net/download
+    *For the 32bit (x86) version please visit the site at https://windows.php.net/download
 
 ### 3. Database
     * Microsoft Access 2013(x64)
-    or
     * Microsoft Access 2016(x64)
-        * AccessDatabaseEngine_X64.exe - must be installed if installing version 2016
+        *AccessDatabaseEngine_X64.exe - must be installed if installing version 2016
           [ADE_x64 Download](https://www.microsoft.com/en-us/download/details.aspx?id=54920)
 
 ## Configuration
@@ -47,8 +44,23 @@ Once all of the above are installed there is a fair amount of configuration that
         * PHP configuration
         * HTTPS configuration - with certificate
 ### 2. Configure PHP.ini file
-        * ODBC
+    **Turn ON (set)**
+        * extension_dir = "C:\PHP\x64\ext"
+        * fastcgi.impersonate = 1
+        * upload_tmp_dir = C:\inetpub\logs\
+        * extension=pdo_odbc
+        * extension=php_odbc.dll
+        * date.timezone = America/Eastern
+        * odbc.allow_persistent = On
         * 
+        * 
+        * 
+        * 
+        * 
+    **Turn OFF (;)**
+        * cgi.force_redirect = 0
+        * fastcgi.logging = 0
+        
 ### 3. Setup ODBC connection in Microsoft Windows
 
 ### 4. Create the users table in Access DB.

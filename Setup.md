@@ -105,7 +105,7 @@ A nicely formatted webpage is displayed showing the current PHP settings.
 - odbc.defaultbinmode = 1
 - extension=php_odbc.dll
 
-[### Optional Settings](https://docs.microsoft.com/en-us/iis/application-frameworks/scenario-build-a-php-website-on-iis/planning-step-2-plan-php-settings#optional-settings)
+[Optional Settings](https://docs.microsoft.com/en-us/iis/application-frameworks/scenario-build-a-php-website-on-iis/planning-step-2-plan-php-settings#optional-settings)
 - max_execution_time = ##
 - memory_limit = ###M
 - display_errors = Off
@@ -117,7 +117,36 @@ A nicely formatted webpage is displayed showing the current PHP settings.
 5. Recycle the IIS Application Pools for PHP to pick up the configuration changes.
 
 ## 3. Setup ODBC connection in Microsoft Windows
- 
 
-## 4. Create the users table in Access DB.
+_Before proceeding_, obtain and install the appropriate ODBC driver for the data source to which you want to connect. In our case it should be [AccessDatabaseEngine_X64.exe](https://github.com/pstcc-inventory-transfer/pstcc-inventory-transfer/wiki/Setup/_edit#4-database) which was installed in a previous step above.
+
+`Note:  You must be a member of the Administrators group on your local machine in order to add or configure an ODBC data source.`
+
+1. Click **Start**, and then click **Control Panel**.
+
+2. In the Control Panel, double-click **Administrative Tools**.
+
+3. In the Administrative Tools dialog box, double-click **ODBC Data Sources (64-bit)**.
+
+4. The ODBC Data Source Administrator dialog box appears.
+
+5. Click User ~~DSN~~, **System DSN**, ~~or File DSN~~, depending on the type of data source you want to add. For more information, see the section About ODBC data sources. _You want the System DSN for our install._
+
+6. Click **Add**.
+
+7. Select the driver that you want to use, and then click Finish or Next. _Microsoft Access Driver(*.mdb, *.accdb)_
+
+8. The ODBC Microsoft Access Setup dialog box appears
+
+    ![ODBC Microsoft Access Setup Dialog Box](https://success.scribesoft.com/servlet/rtaImage?eid=ka232000000PFTm&feoid=00N32000002xOxZ&refid=0EM320000001f6C)
+
+9. The Data Source Name: **MUST** be `PPDB`
+
+10. In the Database section Click **Select** and navigate to where the accdb database is located.
+
+11. Click **OK**
+
+12. Click **OK**
+
+You're Done!
 

@@ -2,14 +2,18 @@
 As stated in the project summary, Pellissippi State had an existing Microsoft Access database and wanted to keep it. Because of this we built our solution on the Microsoft Windows operating system and its Internet Information Services (IIS) to host our website. We then installed PHP 7.2.4 as our scripting language of choice.
 
 ## Installation
-The versions listed below have been tested and verified. If you're using anything other than is listed the results cannot be guaranteed. At you point you get stuck you can find step-by-step instruction on Microsoft's website at the following address: [IIS & PHP Installation Instructions](https://docs.microsoft.com/en-us/iis/application-frameworks/scenario-build-a-php-website-on-iis/configuring-step-1-install-iis-and-php)
+The versions listed below have been tested and verified. If you're using anything other than what is listed the results cannot be guaranteed. At any point you get stuck you can find step-by-step instructions on Microsoft's website at the following address: [Overview: Build a PHP Website on IIS](https://docs.microsoft.com/en-us/iis/application-frameworks/scenario-build-a-php-website-on-iis/overview-build-a-php-website-on-iis) where they will walk you through everything from planning to installation and configuration. I'll try and link each section to the correct page within this document.
 
 ### 1. Operating system
     * Microsoft Windows Server 2012
     * Microsoft Windows Server 2012 R2
     * Microsoft Windows Server 2016 (Recommended)
 
-### 1.a Microsoft Windows Roles and Features
+*We built our dev platform on Server 2012 R2 but the PSCC server was built on Server 2016 and we've made it work on both.
+
+### 1.a Microsoft Windows Roles and Features 
+This section applies to [Configuring Step 1: Install IIS and PHP](https://docs.microsoft.com/en-us/iis/application-frameworks/scenario-build-a-php-website-on-iis/configuring-step-1-install-iis-and-php) in the Microsoft document. At this point it will tell you to try and use the Web PI. You'll want to ignore this part because if you do, you'll quickly discover that it doesn't work. You'll have to use the manual steps but don't worry, they aren't bad at all.
+
 - Roles:
     - Web Server IIS*
         - IIS Management Console
@@ -22,7 +26,7 @@ The versions listed below have been tested and verified. If you're using anythin
 *Add any additional roles you see fit. If you're building an SSL site you may want to add those feature as well.
 **Required for a PHP installation.
 
-### 2. Scripting Language
+### 2. Install PHP
     
 * PHP 7.1 - VC14 x64 Non Thread Safe version [Download 7.1 here](https://windows.php.net/downloads/releases/php-7.1.16-nts-Win32-VC14-x64.zip)
     

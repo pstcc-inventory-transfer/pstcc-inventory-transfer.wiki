@@ -38,7 +38,7 @@ As stated in the document, CGI is the only required role to be installed with PH
 It should be noted that we did not install or use WinCache. Use it at your own risk.
 
 1. Extract all files in the PHP .zip package to a folder of your choice, for example **`C:\PHP\`**.
-2. Extract the WinCache .zip package to the PHP extensions folder (\ext), for example **`C:\PHP\ext`**. The WinCache .zip package contains one file (Php_wincache.dll).
+2. ~~Extract the WinCache .zip package to the PHP extensions folder (\ext), for example **`C:\PHP\ext`**. The WinCache .zip package contains one file (Php_wincache.dll)~~. (You won't use this)
 3. Open Control Panel, click System and Security, click System, and then click Advanced system settings.
 4. In the System Properties window, select the Advanced tab, and then click Environment Variables.
 5. Under System variables, select Path, and then click Edit.

@@ -28,7 +28,8 @@ The versions listed below have been tested and verified. If you're using anythin
 ### 2. Scripting Language
     * PHP 7.1 - VC14 x64 Non Thread Safe version [Download 7.1 here][Download 7.1 here](https://windows.php.net/downloads/releases/php-7.1.16-nts-Win32-VC14-x64.zip)
     or
-    * PHP 7.2 - VC15 x64 Non Thread Safe version [Download 7.2 here]
+    * PHP 7.2 - VC15 x64 Non Thread Safe version 
+[Download 7.2 here](https://windows.php.net/downloads/releases/php-7.2.4-nts-Win32-VC15-x64.zip)
 
 For the 32bit (x86) version please visit the site at https://windows.php.net/download
 
@@ -52,5 +53,3 @@ Once all of the above are installed there is a fair amount of configuration that
 
 ### 4. Create the users table in Access DB.
 
-
-[Download 7.2 here](https://windows.php.net/downloads/releases/php-7.2.4-nts-Win32-VC15-x64.zip)

@@ -37,12 +37,12 @@ As stated in the document, CGI is the only required role to be installed with PH
 
 It should be noted that we did not install or use WinCache. Use it at your own risk.
 
-1. Extract all files in the PHP .zip package to a folder of your choice, for example `C:\PHP\`.
-2. Extract the WinCache .zip package to the PHP extensions folder (\ext), for example `C:\PHP\ext`. The WinCache .zip package contains one file (Php_wincache.dll).
+1. Extract all files in the PHP .zip package to a folder of your choice, for example **`C:\PHP\`**.
+2. Extract the WinCache .zip package to the PHP extensions folder (\ext), for example **`C:\PHP\ext`**. The WinCache .zip package contains one file (Php_wincache.dll).
 3. Open Control Panel, click System and Security, click System, and then click Advanced system settings.
 4. In the System Properties window, select the Advanced tab, and then click Environment Variables.
 5. Under System variables, select Path, and then click Edit.
-6. Add the path to your PHP installation folder to the end of the Variable value, for example `;C:\PHP`. Click OK.
+6. Add the path to your PHP installation folder to the end of the Variable value, for example **`;C:\PHP`**. Click OK.
 
 ## 4. Database
 At this point you'll need to run the Microsoft Access installer for your respective Access version. Office 365 often comes with a version of Microsoft Access. Below are the version we've tested and were able to make work.
@@ -62,7 +62,7 @@ At this point all the applications you will need should be installed. However, t
 8. In the Action panel, click Add Module Mapping.
 9. In Request path, type **`*.php`**.
 10. From the Module menu, select FastCgiModule. ![FastCgiModule](https://support.plesk.com/hc/article_attachments/360002967033/mceclip1.png)
-11. In the Executable box, type the full path to Php-cgi.exe, for example `C:\PHP\Php-cgi.exe`.
+11. In the Executable box, type the full path to Php-cgi.exe, for example **`C:\PHP\Php-cgi.exe`**.
 12. In Name, type a name for the module mapping, for example FastCGI.
 13. Click OK.
 14. Select the hostname of your computer in the Connections panel, and double-click Default Document.
@@ -71,15 +71,15 @@ At this point all the applications you will need should be installed. However, t
 
 ### Test your installation - [To test your PHP installation](https://docs.microsoft.com/en-us/iis/application-frameworks/scenario-build-a-php-website-on-iis/configuring-step-1-install-iis-and-php#to-test-your-php-installation)
 1. Open a text editor, for example Notepad, as Administrator.
-2. In a new file, type the following text: `<?php phpinfo(); ?>`
-3. Save the file as `C:\inetpub\wwwroot\Phpinfo.php`.
+2. In a new file, type the following text: **`<?php phpinfo(); ?>`**
+3. Save the file as **`C:\inetpub\wwwroot\Phpinfo.php`**.
 4. Open a browser and enter the following URL: `http://localhost/phpinfo.php`
 
 A nicely formatted webpage is displayed showing the current PHP settings.
 
 ## 2. Configure PHP.ini file - [To configure ~~the WinCache~~ PHP extension](https://docs.microsoft.com/en-us/iis/application-frameworks/scenario-build-a-php-website-on-iis/configuring-step-2-configure-php-settings#to-configure-the-wincache-php-extension)
 
-1. In Windows Explorer, open your PHP installation folder, for example `C:\PHP`.
+1. In Windows Explorer, open your PHP installation folder, for example **`C:\PHP`**.
 
 2. Choose either the php.ini - development or php.ini - production file, and rename it php.ini.
 

@@ -65,9 +65,9 @@ At this point all the applications you will need should be installed. However, t
 11. In the Executable box, type the full path to Php-cgi.exe, for example **`C:\PHP\Php-cgi.exe`**.
 12. In Name, type a name for the module mapping, for example FastCGI.
 13. Click OK.
-14. Select the hostname of your computer in the Connections panel, and double-click Default Document.
-15. In the Action panel, click Add. Type Index.php in the Name box, and then click OK.
-16. Click Add again. Type Default.php in the Name box, and then click OK.
+14. Select the hostname of your computer in the Connections panel, and double-click `Default Document`.
+15. In the Action panel, click Add. Type **Index.php** in the Name box, and then click OK.
+16. Click Add again. Type **Default.php** in the Name box, and then click OK.
 
 ### Test your installation - [To test your PHP installation](https://docs.microsoft.com/en-us/iis/application-frameworks/scenario-build-a-php-website-on-iis/configuring-step-1-install-iis-and-php#to-test-your-php-installation)
 1. Open a text editor, for example Notepad, as Administrator.

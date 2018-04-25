@@ -60,7 +60,7 @@ At this point all the applications you will need should be installed. However, t
 
 7. Open IIS Manager, select the hostname of your computer in the Connections panel, and then double-click Handler Mappings. ![Handler Mappings Icon](https://www.webdavsystem.com/media/1184/webservertroothandlermappings.png)
 8. In the Action panel, click Add Module Mapping.
-9. In Request path, type `*.php`.
+9. In Request path, type **`*.php`**.
 10. From the Module menu, select FastCgiModule. ![FastCgiModule](https://support.plesk.com/hc/article_attachments/360002967033/mceclip1.png)
 11. In the Executable box, type the full path to Php-cgi.exe, for example `C:\PHP\Php-cgi.exe`.
 12. In Name, type a name for the module mapping, for example FastCGI.
